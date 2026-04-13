@@ -1,0 +1,36 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+nav {
+  background: #333;
+  color: white;
+  padding: 10px;
+}
+
+nav ul {
+  float: right;
+  list-style: none;
+}
+
+nav li {
+  display: inline;
+  margin-left: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+button {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+}
