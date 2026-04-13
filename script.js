@@ -3,8 +3,8 @@ function sendMessage() {
   var output = document.getElementById("output");
 
   if (name === "") {
-    output.innerText = "Please enter your name!";
+    output.innerText = "lakshmi!";
   } else {
-    output.innerText = "Hello " + name + "! Message sent.";
+    output.innerText = " ";
   }
 }
